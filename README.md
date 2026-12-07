@@ -18,6 +18,8 @@ AI engineer based in Giza, Egypt. Information Systems graduate (October 6 Univer
 ## Tech
 
 **Languages:** Python, C++, SQL, JavaScript (Node.js)
-**ML / data:** scikit-learn, pandas, NumPy, Power BI
+**ML / data:** scikit-learn, pandas, NumPy, Matplotlib, Seaborn, Power BI, Looker Studio
 **LLMs:** Claude API (tool use), LangChain, Hugging Face, Pinecone, RAG, AI agents
-**Serving and engineering:** FastAPI, Pydantic, Docker, pytest, GitHub Actions, MySQL
+**Serving and engineering:** FastAPI, Pydantic, Docker, pytest, GitHub Actions, MySQL, Oracle DB
+
+**Spoken languages:** Arabic (native), English (B1, British Council EnglishScore), German (A2)
