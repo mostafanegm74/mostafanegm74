@@ -23,3 +23,7 @@ AI engineer based in Giza, Egypt. Information Systems graduate (October 6 Univer
 **Serving and engineering:** FastAPI, Pydantic, Docker, pytest, GitHub Actions, MySQL, Oracle DB
 
 **Spoken languages:** Arabic (native), English (B1, British Council EnglishScore), German (A2)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/mostafa-negm-ai) · [Upwork](https://www.upwork.com/freelancers/~013539b65520e01532)
