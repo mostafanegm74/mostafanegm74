@@ -26,4 +26,4 @@ AI engineer based in Giza, Egypt. Information Systems graduate (October 6 Univer
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/mostafa-negm-ai) · [Upwork](https://www.upwork.com/freelancers/~013539b65520e01532)
+[Upwork](https://www.upwork.com/freelancers/~013539b65520e01532)
